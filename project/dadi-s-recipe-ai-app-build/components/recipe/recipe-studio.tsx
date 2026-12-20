@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import Image from '@/components/ui/safe-image'
 import Link from 'next/link'
 import { useState } from 'react'
 import { ArrowRight, CircleHelp, Clock, Info, Users } from 'lucide-react'

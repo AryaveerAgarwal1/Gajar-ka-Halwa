@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import Image from '@/components/ui/safe-image'
 import { useEffect, useImperativeHandle, useRef, useState } from 'react'
 import { Captions, Pause, Play, Volume2, VolumeX } from 'lucide-react'
 import type { Recipe } from '@/lib/types'

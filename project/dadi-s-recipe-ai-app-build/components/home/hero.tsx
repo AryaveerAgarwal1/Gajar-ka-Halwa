@@ -1,4 +1,4 @@
-import Image from 'next/image'
+import Image from '@/components/ui/safe-image'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import { DEMO_RECIPE_ID } from '@/lib/mock'
